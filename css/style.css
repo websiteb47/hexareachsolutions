@@ -1138,9 +1138,8 @@ header.header-light #btn-extra span {
   height: 100vh;
   z-index: 1002;
 
-  background: rgba(255, 255, 255, .5);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: #ffffff !important;
+  box-shadow: -15px 0 50px rgba(0, 0, 0, 0.18) !important;
 
   overflow: hidden;
   transition: right .4s ease;
@@ -16015,4 +16014,186 @@ footer .contact-info h6 {
 /* Also changing the icons to red to match the headings nicely */
 footer .contact-icon i {
     color: #e53935 !important;
+}
+
+
+/* ==================================================
+   OFF-CANVAS MENU & MENU ITEMS STYLING (Solid & High-Contrast)
+================================================== */
+#extra-wrap {
+  background: #ffffff !important;
+  box-shadow: -15px 0 50px rgba(0, 0, 0, 0.18) !important;
+}
+
+#extra-content {
+  background: #ffffff !important;
+  padding: 45px 35px !important;
+}
+
+/* Headings inside drawer */
+#extra-content h5 {
+  color: #0b1b42 !important;
+  font-weight: 800 !important;
+  font-size: 18px !important;
+  letter-spacing: -0.2px;
+  margin-bottom: 16px !important;
+}
+
+#extra-content h5.mb-3 {
+  color: #f57f17 !important;
+}
+
+/* Menu Items (.ul-check) */
+#extra-content .ul-check {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+#extra-content .ul-check li {
+  position: relative !important;
+  margin: 10px 0 !important;
+  padding: 6px 14px 6px 34px !important;
+  border-radius: 8px !important;
+  transition: all 0.25s ease !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+#extra-content .ul-check li:hover {
+  background: #f0f6ff !important;
+  transform: translateX(5px) !important;
+}
+
+#extra-content .ul-check li a {
+  color: #1a273a !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.2px !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  transition: color 0.25s ease !important;
+}
+
+#extra-content .ul-check li:hover a {
+  color: #1565c0 !important;
+}
+
+/* Checkmark icons */
+#extra-content .ul-check li:before {
+  content: "\f00c" !important;
+  font-family: "FontAwesome" !important;
+  position: absolute !important;
+  left: 10px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  color: #1565c0 !important;
+  font-size: 14px !important;
+  font-weight: 900 !important;
+  transition: all 0.25s ease !important;
+}
+
+#extra-content .ul-check li:hover:before {
+  color: #f57f17 !important;
+  transform: translateY(-50%) scale(1.15) !important;
+}
+
+/* Contact Us Information */
+#extra-content > div:not(.spacer-30-line):not(.social-icons) {
+  color: #1e293b !important;
+  font-size: 14.5px !important;
+  font-weight: 600 !important;
+  line-height: 1.6 !important;
+  margin-bottom: 12px !important;
+  display: flex !important;
+  align-items: flex-start !important;
+}
+
+#extra-content i.fa-solid {
+  color: #1565c0 !important;
+  font-size: 16px !important;
+  width: 22px !important;
+  text-align: center !important;
+  margin-right: 10px !important;
+  margin-top: 3px !important;
+  flex-shrink: 0 !important;
+}
+
+/* About Us Paragraph */
+#extra-content p {
+  color: #334155 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 1.7 !important;
+}
+
+/* Social Icons */
+#extra-content .social-icons a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 38px !important;
+  height: 38px !important;
+  border-radius: 50% !important;
+  background: #edf4fc !important;
+  color: #1565c0 !important;
+  margin-right: 8px !important;
+  transition: all 0.3s ease !important;
+  font-size: 15px !important;
+  text-decoration: none !important;
+}
+
+#extra-content .social-icons a:hover {
+  background: #1565c0 !important;
+  color: #ffffff !important;
+  transform: translateY(-3px) !important;
+}
+
+/* Close Button */
+#btn-close {
+  top: 35px !important;
+  right: 35px !important;
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 50% !important;
+  background: #f1f5f9 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+}
+
+#btn-close:hover {
+  background: #fee2e2 !important;
+}
+
+#btn-close span {
+  background: #1e293b !important;
+  height: 2px !important;
+  width: 18px !important;
+  transition: background 0.25s ease !important;
+}
+
+#btn-close:hover span {
+  background: #ef4444 !important;
+}
+
+/* Dividers */
+#extra-content .spacer-30-line {
+  height: 1px !important;
+  background: #e2e8f0 !important;
+  margin: 22px 0 !important;
+  border: none !important;
+}
+
+/* Responsive adjustment for small devices */
+@media (max-width: 576px) {
+  #extra-wrap {
+    width: 100% !important;
+    right: -100% !important;
+  }
+  #extra-content {
+    padding: 35px 22px !important;
+  }
 }
