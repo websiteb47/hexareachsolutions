@@ -22,7 +22,9 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
     <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@500;600;700;800&family=Sora:wght@600;700;800&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
 
     <style>
         <!---footercontact
@@ -1702,6 +1704,602 @@
         0s
         !important;
         }
+        /*
+        ==================================================
+        HERO
+        DIGITAL
+        MARKETING
+        BANNER
+        SLIDER
+        ==================================================
+        */
+        .hero-slider-section
+        {
+        position:
+        relative;
+        background:
+        #06102a;
+        overflow:
+        hidden;
+        padding:
+        0
+        !important;
+        }
+        .hero-carousel
+        {
+        position:
+        relative;
+        display:
+        grid;
+        grid-template-columns:
+        1fr;
+        width:
+        100%;
+        }
+        .hero-slide
+        {
+        grid-area:
+        1
+        /
+        1;
+        position:
+        relative;
+        min-height:
+        620px;
+        display:
+        flex;
+        align-items:
+        center;
+        padding:
+        135px
+        0
+        85px
+        0;
+        opacity:
+        0;
+        visibility:
+        hidden;
+        pointer-events:
+        none;
+        transition:
+        opacity
+        0.75s
+        ease,
+        visibility
+        0.75s
+        ease;
+        z-index:
+        1;
+        }
+        .hero-slide.active
+        {
+        opacity:
+        1;
+        visibility:
+        visible;
+        pointer-events:
+        auto;
+        z-index:
+        2;
+        }
+        .hero-slide-bg
+        {
+        position:
+        absolute;
+        inset:
+        0;
+        width:
+        100%;
+        height:
+        100%;
+        object-fit:
+        cover;
+        object-position:
+        right
+        center;
+        z-index:
+        0;
+        transform:
+        scale(1.04);
+        transition:
+        transform
+        6s
+        ease;
+        }
+        .hero-slide.active
+        .hero-slide-bg
+        {
+        transform:
+        scale(1);
+        }
+        .hero-slide-overlay
+        {
+        position:
+        absolute;
+        inset:
+        0;
+        background:
+        linear-gradient(95deg,
+        rgba(6,
+        15,
+        38,
+        0.94)
+        0%,
+        rgba(6,
+        15,
+        38,
+        0.80)
+        46%,
+        rgba(6,
+        15,
+        38,
+        0.25)
+        100%);
+        z-index:
+        1;
+        }
+        .hero-slide-content
+        {
+        position:
+        relative;
+        z-index:
+        3;
+        max-width:
+        640px;
+        }
+        .hero-badge
+        {
+        display:
+        inline-flex;
+        align-items:
+        center;
+        gap:
+        8px;
+        padding:
+        7px
+        18px;
+        border-radius:
+        50px;
+        background:
+        rgba(245,
+        127,
+        23,
+        0.18);
+        border:
+        1px
+        solid
+        rgba(255,
+        167,
+        38,
+        0.45);
+        color:
+        #ffb74d;
+        font-size:
+        13px;
+        font-weight:
+        700;
+        letter-spacing:
+        0.9px;
+        text-transform:
+        uppercase;
+        margin-bottom:
+        18px;
+        }
+        .hero-slide-title
+        {
+        font-family:
+        'Sora',
+        'Urbanist',
+        sans-serif;
+        font-size:
+        clamp(2.15rem,
+        4.3vw,
+        3.8rem);
+        font-weight:
+        800;
+        line-height:
+        1.15;
+        letter-spacing:
+        -1px;
+        color:
+        #ffffff;
+        margin-bottom:
+        18px;
+        }
+        .hero-slide[lang="te"]
+        .hero-badge,
+        .hero-slide[lang="te"]
+        .hero-slide-title,
+        .hero-slide[lang="te"]
+        .hero-slide-desc,
+        .hero-slide[lang="te"]
+        .btn-main,
+        .hero-slide[lang="te"]
+        .hero-btn-outline
+        {
+        font-family:
+        'Noto
+        Sans
+        Telugu',
+        'Urbanist',
+        sans-serif;
+        letter-spacing:
+        0;
+        }
+        .hero-slide[lang="te"]
+        .hero-badge
+        {
+        text-transform:
+        none;
+        font-size:
+        14px;
+        }
+        .hero-slide[lang="te"]
+        .hero-slide-title
+        {
+        font-size:
+        clamp(1.9rem,
+        3.7vw,
+        3.25rem);
+        line-height:
+        1.34;
+        }
+        .hero-slide-desc
+        {
+        font-size:
+        17.5px;
+        line-height:
+        1.7;
+        color:
+        rgba(240,
+        246,
+        255,
+        0.9);
+        margin-bottom:
+        28px;
+        max-width:
+        560px;
+        }
+        .hero-cta-group
+        {
+        display:
+        flex;
+        flex-wrap:
+        wrap;
+        align-items:
+        center;
+        gap:
+        14px;
+        }
+        .hero-btn-outline
+        {
+        display:
+        inline-flex;
+        align-items:
+        center;
+        gap:
+        8px;
+        padding:
+        12px
+        26px;
+        border-radius:
+        50px;
+        border:
+        1.5px
+        solid
+        rgba(255,
+        255,
+        255,
+        0.35);
+        color:
+        #ffffff;
+        font-weight:
+        600;
+        font-size:
+        15px;
+        background:
+        rgba(255,
+        255,
+        255,
+        0.08);
+        backdrop-filter:
+        blur(6px);
+        transition:
+        all
+        0.3s
+        ease;
+        text-decoration:
+        none;
+        }
+        .hero-btn-outline:hover
+        {
+        background:
+        #ffffff;
+        color:
+        #0b1b42;
+        border-color:
+        #ffffff;
+        transform:
+        translateY(-2px);
+        }
+        .hero-nav-btn
+        {
+        position:
+        absolute;
+        top:
+        50%;
+        transform:
+        translateY(-50%);
+        z-index:
+        6;
+        width:
+        46px;
+        height:
+        46px;
+        border-radius:
+        50%;
+        border:
+        1px
+        solid
+        rgba(255,
+        255,
+        255,
+        0.25);
+        background:
+        rgba(8,
+        20,
+        52,
+        0.55);
+        backdrop-filter:
+        blur(8px);
+        color:
+        #ffffff;
+        font-size:
+        22px;
+        display:
+        flex;
+        align-items:
+        center;
+        justify-content:
+        center;
+        cursor:
+        pointer;
+        transition:
+        all
+        0.3s
+        ease;
+        }
+        .hero-nav-btn:hover
+        {
+        background:
+        #f57f17;
+        border-color:
+        #f57f17;
+        transform:
+        translateY(-50%)
+        scale(1.06);
+        }
+        .hero-nav-prev
+        {
+        left:
+        20px;
+        }
+        .hero-nav-next
+        {
+        right:
+        20px;
+        }
+        .hero-controls-bar
+        {
+        position:
+        relative;
+        z-index:
+        6;
+        margin-top:
+        -42px;
+        padding-bottom:
+        18px;
+        }
+        .hero-lang-dots
+        {
+        display:
+        inline-flex;
+        align-items:
+        center;
+        gap:
+        10px;
+        background:
+        rgba(6,
+        15,
+        38,
+        0.65);
+        border:
+        1px
+        solid
+        rgba(255,
+        255,
+        255,
+        0.16);
+        backdrop-filter:
+        blur(8px);
+        padding:
+        6px;
+        border-radius:
+        50px;
+        }
+        .hero-slide-tab
+        {
+        border:
+        none;
+        background:
+        transparent;
+        color:
+        rgba(255,
+        255,
+        255,
+        0.78);
+        font-size:
+        13px;
+        font-weight:
+        700;
+        padding:
+        7px
+        16px;
+        border-radius:
+        50px;
+        cursor:
+        pointer;
+        transition:
+        all
+        0.3s
+        ease;
+        display:
+        inline-flex;
+        align-items:
+        center;
+        gap:
+        6px;
+        }
+        .hero-slide-tab
+        .dot-indicator
+        {
+        width:
+        7px;
+        height:
+        7px;
+        border-radius:
+        50%;
+        background:
+        rgba(255,
+        255,
+        255,
+        0.45);
+        transition:
+        all
+        0.3s
+        ease;
+        }
+        .hero-slide-tab.active
+        {
+        background:
+        linear-gradient(135deg,
+        #1565c0,
+        #4786ee);
+        color:
+        #ffffff;
+        box-shadow:
+        0
+        4px
+        14px
+        rgba(21,
+        101,
+        192,
+        0.45);
+        }
+        .hero-slide-tab.active
+        .dot-indicator
+        {
+        background:
+        #ffb74d;
+        transform:
+        scale(1.25);
+        }
+        .hero-stats-wrap
+        {
+        position:
+        relative;
+        z-index:
+        5;
+        background:
+        linear-gradient(180deg,
+        rgba(6,
+        16,
+        42,
+        0.4)
+        0%,
+        #071330
+        40%);
+        border-top:
+        1px
+        solid
+        rgba(255,
+        255,
+        255,
+        0.08);
+        padding:
+        28px
+        0
+        42px
+        0;
+        }
+        @media
+        (max-width:
+        991px)
+        {
+        .hero-slide
+        {
+        min-height:
+        540px;
+        padding:
+        120px
+        0
+        80px
+        0;
+        }
+        .hero-slide-overlay
+        {
+        background:
+        linear-gradient(180deg,
+        rgba(6,
+        15,
+        38,
+        0.88)
+        0%,
+        rgba(6,
+        15,
+        38,
+        0.82)
+        65%,
+        rgba(6,
+        15,
+        38,
+        0.92)
+        100%);
+        }
+        .hero-nav-btn
+        {
+        display:
+        none;
+        }
+        }
+        @media
+        (max-width:
+        576px)
+        {
+        .hero-slide
+        {
+        min-height:
+        500px;
+        padding:
+        110px
+        0
+        75px
+        0;
+        }
+        .hero-slide-desc
+        {
+        font-size:
+        15.5px;
+        }
+        .hero-stats-wrap
+        {
+        padding:
+        24px
+        0
+        36px
+        0;
+        }
+        }
 
     </style>
 
@@ -1828,141 +2426,122 @@
 
             <div id="top"></div>
 
-            <section class="relative jarallax overflow-hidden">
-                <img src="images/background/bg1.png" class="jarallax-img" alt=""
-                    style="filter: grayscale(20%) brightness(40%);">
-                <canvas id="networkCanvas"></canvas>
-                <div class="container relative z-2">
-                    <div class="row g-4 align-items-center relative">
-                        <div class="spacer-single sm-hide"></div>
-                        <div class="col-lg-6">
-                            <h1 class="wow fadeInUp hero-title" data-wow-delay=".2s">
-                                Where Creativity Meets Digital Innovation.
-                            </h1>
-                            <p class="lead wow fadeInUp" data-wow-delay=".4s" style="color: aliceblue;">We transform
-                                ideas into powerful brands with creative marketing, smart technology, and result-driven
-                                digital solutions.</p>
-                            <a class="btn-main mt-2 wow fadeInUp" data-wow-delay=".6s" href="contact.html">Get Free
-                                Proposal</a>
-                        </div>
+            <section class="hero-slider-section" id="hero-banner-slider" aria-label="Digital Marketing Hero Banner">
+                <div class="hero-carousel">
 
-                        <div class="col-lg-6">
-                            <div class="hero-illustration">
-
-                                <img src="images/background/right-img.png" class="main-img" alt="Digital Marketing">
-
-                                <div class="float-icon icon1">
-                                    <i class="ri-google-fill" style="color: coral;"></i>
+                    <!-- Slide 1: Telugu Digital Marketing Banner (Default Active) -->
+                    <div class="hero-slide active" lang="te" data-slide="0">
+                        <img src="images/background/hero-slide-te.jpg" class="hero-slide-bg"
+                            alt="HEXA REACH SOLUTIONS & Hexa Reach Digital Podcast">
+                        <div class="hero-slide-overlay"></div>
+                        <div class="container relative z-2">
+                            <div class="hero-slide-content">
+                                <div class="hero-badge">
+                                    <i class="ri-megaphone-line"></i>
+                                    <span>మీ డిజిటల్ అవసరాలకు సరైన చిరునామా!</span>
                                 </div>
-
-                                <div class="float-icon icon2">
-                                    <i class="ri-search-eye-line" style="color: darkviolet;"></i>
+                                <h1 class="hero-slide-title"
+                                    style="font-family: 'Sora', 'Urbanist', sans-serif; font-size: clamp(1.85rem, 3.4vw, 3.05rem); line-height: 1.22;">
+                                    HEXA REACH SOLUTIONS &amp; Hexa Reach Digital Podcast
+                                </h1>
+                                <p class="hero-slide-desc">
+                                    మీ వ్యాపారానికి డిజిటల్ గుర్తింపు… మీ విజయానికి కొత్త మార్గం!
+                                </p>
+                                <div class="hero-cta-group">
+                                    <a class="btn-main" href="contact.html">ఉచిత సలహా పొందండి</a>
+                                    <a class="hero-btn-outline" href="services.html">మా సేవలు చూడండి <i
+                                            class="ri-arrow-right-line"></i></a>
                                 </div>
-
-                                <div class="float-icon icon3">
-                                    <i class="ri-line-chart-line" style="color: #20a9c6;"></i>
-                                </div>
-
-                                <div class="float-icon icon4">
-                                    <i class="ri-global-line" style="color: red;"></i>
-                                </div>
-
-                                <div class="float-icon icon5">
-                                    <i class="ri-megaphone-line" style="color: #d11ac3;"></i>
-                                </div>
-
-                                <div class="float-icon icon6">
-                                    <i class="ri-bar-chart-box-line"></i>
-                                </div>
-
                             </div>
                         </div>
                     </div>
 
-                    <div class="spacer-single"></div>
+                    <!-- Slide 2: English Digital Marketing Banner -->
+                    <div class="hero-slide" lang="en" data-slide="1">
+                        <img src="images/background/hero-slide-en.jpg" class="hero-slide-bg"
+                            alt="HEXA REACH SOLUTIONS & Hexa Reach Digital Podcast">
+                        <div class="hero-slide-overlay"></div>
+                        <div class="container relative z-2">
+                            <div class="hero-slide-content">
+                                <div class="hero-badge">
+                                    <i class="ri-rocket-2-line"></i>
+                                    <span>The Right Address for Your Digital Needs!</span>
+                                </div>
+                                <h2 class="hero-slide-title"
+                                    style="font-family: 'Sora', 'Urbanist', sans-serif; font-size: clamp(1.85rem, 3.4vw, 3.05rem); line-height: 1.22;">
+                                    HEXA REACH SOLUTIONS &amp; Hexa Reach Digital Podcast
+                                </h2>
+                                <p class="hero-slide-desc">
+                                    Digital identity for your business… a new path to your success!
+                                </p>
+                                <div class="hero-cta-group">
+                                    <a class="btn-main" href="contact.html">Get Free Proposal</a>
+                                    <a class="hero-btn-outline" href="services.html">Explore Services <i
+                                            class="ri-arrow-right-line"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-                    <div class="row g-4">
-                        <div class="col-md-4 col-sm-6 mb-sm-30">
-                            <div class="de_count text-center fs-15 wow fadeInRight" data-wow-delay=".0s">
-                                <h3 class="fs-72 fs-xs-60 mb-0">+<span class="timer" data-to="5"
-                                        data-speed="3000">0</span></h3>
-                                <div class="fs-18">Year's of Experience</div>
-                            </div>
+                    <!-- Prev / Next Arrow Controls -->
+                    <button type="button" class="hero-nav-btn hero-nav-prev" id="heroPrevBtn"
+                        aria-label="Previous slide">
+                        <i class="ri-arrow-left-s-line"></i>
+                    </button>
+                    <button type="button" class="hero-nav-btn hero-nav-next" id="heroNextBtn" aria-label="Next slide">
+                        <i class="ri-arrow-right-s-line"></i>
+                    </button>
+
+                </div>
+
+                <!-- Language / Slide Selector Bar -->
+                <div class="hero-controls-bar">
+                    <div class="container">
+                        <div class="hero-lang-dots" role="tablist" aria-label="Banner slide selector">
+                            <button type="button" class="hero-slide-tab active" data-target="0" role="tab"
+                                aria-selected="true">
+                                <span class="dot-indicator"></span>
+                                <span>తెలుగు</span>
+                            </button>
+                            <button type="button" class="hero-slide-tab" data-target="1" role="tab"
+                                aria-selected="false">
+                                <span class="dot-indicator"></span>
+                                <span>English</span>
+                            </button>
                         </div>
-                        <div class="col-md-4 col-sm-6 mb-sm-30">
-                            <div class="de_count text-center fs-15 wow fadeInRight" data-wow-delay=".2s">
-                                <h3 class="fs-72 fs-xs-60 mb-0">+<span class="timer" data-to="150"
-                                        data-speed="3000">0</span></h3>
-                                <div class="fs-18">Happy Customeres</div>
+                    </div>
+                </div>
+
+                <!-- Key Metrics Strip -->
+                <div class="hero-stats-wrap">
+                    <div class="container">
+                        <div class="row g-4">
+                            <div class="col-md-4 col-sm-6 mb-sm-30">
+                                <div class="de_count text-center fs-15 wow fadeInRight" data-wow-delay=".0s">
+                                    <h3 class="fs-72 fs-xs-60 mb-0">+<span class="timer" data-to="5"
+                                            data-speed="3000">0</span></h3>
+                                    <div class="fs-18">Year's of Experience</div>
+                                </div>
                             </div>
-                        </div>
-                        <div class="col-md-4 col-sm-6 mb-sm-30">
-                            <div class="de_count text-center fs-15 wow fadeInRight" data-wow-delay=".4s">
-                                <h3 class="fs-72 fs-xs-60 mb-0">+<span class="timer" data-to="250"
-                                        data-speed="3000">0</span></h3>
-                                <div class="fs-18">Value of Projects</div>
+                            <div class="col-md-4 col-sm-6 mb-sm-30">
+                                <div class="de_count text-center fs-15 wow fadeInRight" data-wow-delay=".2s">
+                                    <h3 class="fs-72 fs-xs-60 mb-0">+<span class="timer" data-to="150"
+                                            data-speed="3000">0</span></h3>
+                                    <div class="fs-18">Happy Customers</div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-6 mb-sm-30">
+                                <div class="de_count text-center fs-15 wow fadeInRight" data-wow-delay=".4s">
+                                    <h3 class="fs-72 fs-xs-60 mb-0">+<span class="timer" data-to="250"
+                                            data-speed="3000">0</span></h3>
+                                    <div class="fs-18">Value of Projects</div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
             </section>
-
-
-            <!---SCrolling service-->
-            <section class="section-dark p-0" aria-label="section">
-                <div class="bg-color text-light d-flex py-4 lh-1 rot-2 mt-min-50">
-                    <div class="de-marquee-list-1">
-                        <span class="fs-60 mx-3">Social Media Marketing</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-
-                        <span class="fs-60 mx-3">Brand Promotions</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-
-                        <span class="fs-60 mx-3">Video Editing</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-
-                        <span class="fs-60 mx-3">SEO Strategy</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-
-                        <span class="fs-60 mx-3">Digital Services</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-
-                        <span class="fs-60 mx-3">Graphic Designs</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-
-                        <span class="fs-60 mx-3">Website Design</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-
-                        <span class="fs-60 mx-3">Content Marketing</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-
-                        <span class="fs-60 mx-3">Social Media AD's</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-                        <span class="fs-60 mx-3">Podcast Marketing</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-                    </div>
-                </div>
-
-                <div class="bg-color-2 text-light d-flex py-4 lh-1 rot-min-1 mt-min-20">
-                    <div class="de-marquee-list-2">
-                        <span class="fs-60 mx-3">SEO Strategy</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-
-                        <span class="fs-60 mx-3">Content Marketing</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-                        <span class="fs-60 mx-3">Website Design</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-                        <span class="fs-60 mx-3">Content Marketing</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-                        <span class="fs-60 mx-3">Brand Promotions</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-                        <span class="fs-60 mx-3">Podcast Marketing</span>
-                        <span class="fs-60 mx-3 op-3">/</span>
-                    </div>
-                </div>
-            </section>
-            <!---Scrolling service End-->
 
 
             <!--services section-->
@@ -3166,23 +3745,24 @@
     <!-- JavaScript Files -->
     <script src="js/vendors.js"></script>
     <script src="js/designesia.js"></script>
-    <script src="js/custom-marquee.js"></script>
 
 
 
     <script>
-        document.getElementById("contact_form").addEventListener("submit", function (e) {
+        const contactForm = document.getElementById("contact_form");
+        if (contactForm) {
+            contactForm.addEventListener("submit", function (e) {
 
-            e.preventDefault();
+                e.preventDefault();
 
-            let name = document.getElementById("name").value;
-            let email = document.getElementById("email").value;
-            let phone = document.getElementById("phone").value;
-            let service = document.getElementById("service").value;
-            let message = document.getElementById("message").value;
+                let name = document.getElementById("name").value;
+                let email = document.getElementById("email").value;
+                let phone = document.getElementById("phone").value;
+                let service = document.getElementById("service").value;
+                let message = document.getElementById("message").value;
 
-            let text =
-                `*New Enquiry - Hexa Reach Solutions*
+                let text =
+                    `*New Enquiry - Hexa Reach Solutions*
 
 👤 Full Name: ${name}
 📧 Email: ${email}
@@ -3192,137 +3772,85 @@
 📝 Message:
 ${message}`;
 
-            let whatsappURL =
-                "https://wa.me/919581823990?text=" +
-                encodeURIComponent(text);
+                let whatsappURL =
+                    "https://wa.me/919581823990?text=" +
+                    encodeURIComponent(text);
 
-            window.open(whatsappURL, "_blank");
+                window.open(whatsappURL, "_blank");
 
-        });
+            });
+        }
     </script>
 
     <script>
-        const canvas = document.getElementById("networkCanvas");
-        const ctx = canvas.getContext("2d");
+        (function () {
+            const sliderSection = document.getElementById("hero-banner-slider");
+            if (!sliderSection) return;
 
-        let particles = [];
-        const mouse = { x: null, y: null, radius: 150 };
+            const slides = Array.from(sliderSection.querySelectorAll(".hero-slide"));
+            const tabs = Array.from(sliderSection.querySelectorAll(".hero-slide-tab"));
+            const prevBtn = document.getElementById("heroPrevBtn");
+            const nextBtn = document.getElementById("heroNextBtn");
 
-        function resize() {
-            canvas.width = canvas.offsetWidth;
-            canvas.height = canvas.offsetHeight;
-        }
+            let currentIndex = 0;
+            let autoTimer = null;
+            const intervalMs = 6000;
 
-        resize();
-        window.addEventListener("resize", resize);
-
-        window.addEventListener("mousemove", (e) => {
-            const rect = canvas.getBoundingClientRect();
-            mouse.x = e.clientX - rect.left;
-            mouse.y = e.clientY - rect.top;
-        });
-
-        class Particle {
-
-            constructor() {
-
-                this.x = Math.random() * canvas.width;
-                this.y = Math.random() * canvas.height;
-
-                this.vx = (Math.random() - .5) * 0.6;
-                this.vy = (Math.random() - .5) * 0.6;
-
-                this.size = 2;
+            function goToSlide(index) {
+                currentIndex = (index + slides.length) % slides.length;
+                slides.forEach((slide, i) => {
+                    slide.classList.toggle("active", i === currentIndex);
+                });
+                tabs.forEach((tab, i) => {
+                    const isActive = i === currentIndex;
+                    tab.classList.toggle("active", isActive);
+                    tab.setAttribute("aria-selected", isActive ? "true" : "false");
+                });
             }
 
-            update() {
+            function startAutoSlide() {
+                stopAutoSlide();
+                autoTimer = setInterval(() => {
+                    goToSlide(currentIndex + 1);
+                }, intervalMs);
+            }
 
-                this.x += this.vx;
-                this.y += this.vy;
-
-                if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
-                if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
-
-                const dx = mouse.x - this.x;
-                const dy = mouse.y - this.y;
-
-                const dist = Math.sqrt(dx * dx + dy * dy);
-
-                if (dist < mouse.radius) {
-
-                    this.x -= dx / 60;
-                    this.y -= dy / 60;
-
+            function stopAutoSlide() {
+                if (autoTimer) {
+                    clearInterval(autoTimer);
+                    autoTimer = null;
                 }
-
             }
 
-            draw() {
-
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                ctx.fillStyle = "rgba(255,255,255,.8)";
-                ctx.fill();
-
+            if (prevBtn) {
+                prevBtn.addEventListener("click", () => {
+                    goToSlide(currentIndex - 1);
+                    startAutoSlide();
+                });
             }
 
-        }
+            if (nextBtn) {
+                nextBtn.addEventListener("click", () => {
+                    goToSlide(currentIndex + 1);
+                    startAutoSlide();
+                });
+            }
 
-        for (let i = 0; i < 250; i++) {
-
-            particles.push(new Particle());
-
-        }
-
-        function connect() {
-
-            for (let a = 0; a < particles.length; a++) {
-
-                for (let b = a; b < particles.length; b++) {
-
-                    let dx = particles[a].x - particles[b].x;
-                    let dy = particles[a].y - particles[b].y;
-
-                    let dist = Math.sqrt(dx * dx + dy * dy);
-
-                    if (dist < 120) {
-
-                        ctx.strokeStyle = `rgba(255,255,255,${1 - dist / 120})`;
-
-                        ctx.lineWidth = .5;
-
-                        ctx.beginPath();
-
-                        ctx.moveTo(particles[a].x, particles[a].y);
-
-                        ctx.lineTo(particles[b].x, particles[b].y);
-
-                        ctx.stroke();
-
+            tabs.forEach((tab) => {
+                tab.addEventListener("click", () => {
+                    const target = Number(tab.getAttribute("data-target"));
+                    if (!Number.isNaN(target)) {
+                        goToSlide(target);
+                        startAutoSlide();
                     }
-
-                }
-
-            }
-
-        }
-
-        function animate() {
-
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-            particles.forEach(p => {
-                p.update();
-                p.draw();
+                });
             });
 
-            connect();
+            sliderSection.addEventListener("mouseenter", stopAutoSlide);
+            sliderSection.addEventListener("mouseleave", startAutoSlide);
 
-            requestAnimationFrame(animate);
-
-        }
-
-        animate();
+            startAutoSlide();
+        })();
     </script>
 
 
